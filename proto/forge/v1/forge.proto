@@ -364,6 +364,8 @@ message ForgeSetCheckRequest {
   string conclusion = 5;
   // Where a human goes for detail.
   string details_url = 6;
+  // Human-readable diagnostic for the forge check, including failures without a log.
+  string summary = 7;
 }
 
 message ForgeCommentRequest {
